@@ -2179,20 +2179,38 @@ country: "BETUL8 🇸🇴, Bulgarian EEZ, Bulgaria 🇧🇬",
     country: "Brănești, Moldova 🇲🇩"
   },
 
-                  {
+      {
     lat: 46.455,
     lng: 29.985833,
     type: 'drone',      // used for filtering
     risk: 'yellow',
     place: 'others',
-    year: '2026',
-    month: '10',
-    popupType: 'Crash site', // shown in popup
-    date: '03 Oct 2026, 07:53',
-    details: "Two drones and three rockets entered Moldovan airspace between 07:45 and 08:00 before crashing in Moldova. The explosion occured at 07:53 while the crash site was identified at 08:20. <br> No casualties were reported.",
-    link: "https://unimedia.info/ro/news/7c784254b8d568b4/cronologia-deflagratiilor-minut-cu-minut-cand-si-unde-exact-au-explodat-cele-5-drone-politia-a-securizat-zonele",
-    country: "Crocmaz, Moldova 🇲🇩"
-  },
+  year: ['2026'],
+  month: ['10, 11'],
+ country: "Crocmaz, Moldova 🇲🇩",
+
+  incidents: [
+         {
+       popupType: 'Crash site', // shown in popup
+       date: '03 Oct 2026, 07:53',
+       details: "Two drones and three rockets entered Moldovan airspace between 07:45 and 08:00 before crashing in Moldova. The explosion occured at 07:53 while the crash site was identified at 08:20. <br> No casualties were reported.",
+       link: "https://unimedia.info/ro/news/7c784254b8d568b4/cronologia-deflagratiilor-minut-cu-minut-cand-si-unde-exact-au-explodat-cele-5-drone-politia-a-securizat-zonele",
+    },
+       {
+       popupType: 'Drone incursion', // shown in popup
+       date: '20 Nov 2026, 14:48 - 14:49',
+       details: "A drone entered Moldovan airspace from Yaski, Ukraine in the direction of Crocmaz at 14:48 and left again a minute later near Tudora flying towards Udobnoe in the Odesa region of Ukraine.",
+       link: "https://www.army.md/index.php/en/press-releases/inform-41",
+    },
+     
+    {
+       popupType: 'Drone incursion', // shown in popup
+       date: '28 Nov 2026, 14:58 - 15:00',
+       details: "At 14:58 a drone entered Moldovan airspace near Crocmaz before leaving at 15:00 near Palanca towards Ukraine.",
+       link: "https://www.army.md/index.php/en/press-releases/inform-44",
+    },
+  ]
+},
    
          {
     lat: 47.083333,
@@ -2267,16 +2285,16 @@ country: "Palanca, Moldova 🇲🇩",
 
   incidents: [
          {
-      popupType: 'Drone incursion', // shown in popup
-      date: '21 Sep 2026, 12:34 - 12:36 ',
-     details: "At 12:34 a drone entered Moldovan airspace from Maiaki, Odesa Oblast, and left again at 12:36 in the direction of Biliaivka, Odesa Oblast.",
-      link: "https://www.army.md/en/press-releases/inform-18",
+         popupType: 'Drone incursion', // shown in popup
+         date: '21 Sep 2026, 12:34 - 12:36 ',
+         details: "At 12:34 a drone entered Moldovan airspace from Maiaki, Odesa Oblast, and left again at 12:36 in the direction of Biliaivka, Odesa Oblast.",
+         link: "https://www.army.md/en/press-releases/inform-18",
     },
     {
        popupType: 'Drone incursion', // shown in popup
-    date: '03 Oct 2026, 08:04 - 08:05',
-    details: "An object entered Moldovan airspace at 08:04 from Udobnoe, Odesa Oblast, and left a minute later in the direction of Bilyaivka, Odesa Oblast.",
-    link: "https://www.army.md/index.php/en/press-releases/clarification",
+       date: '03 Oct 2026, 08:04 - 08:05',
+       details: "An object entered Moldovan airspace at 08:04 from Udobnoe, Odesa Oblast, and left a minute later in the direction of Bilyaivka, Odesa Oblast.",
+       link: "https://www.army.md/index.php/en/press-releases/clarification",
     },
   ]
 },
@@ -2310,6 +2328,12 @@ country: "Palanca, Moldova 🇲🇩",
     details: "A drone entered Moldovan airspace at 20:04 near Pervomaisc before leaving the airspace a minute later in the direction of Limanske, Odesa Oblast. ",
     link: "https://www.army.md/index.php/en/press-releases/inform-26",
     },
+         {
+       popupType: 'Rocket incursion', // shown in popup
+    date: '11 Nov 2026, 06:06 - 06:10',
+    details: "Two Russian Banderol missiles entered Moldovan airspace. The first missile crossed into Moldovan airspace near Pervomaisc from Lymanske at 06:06. At 06:10 the missile left again in the direction of Razdelnaya",
+    link: "https://www.army.md/index.php/en/press-releases/inform-37",
+    },
   ]
 },
 
@@ -2327,21 +2351,32 @@ country: "Palanca, Moldova 🇲🇩",
     link: "https://www.army.md/en/press-releases/inform-28",
     country: "Geamăna, Moldova 🇲🇩"
   },
-
-               {
+   
+   {
     lat: 46.538889,
     lng: 29.856667,
     type: 'drone',      // used for filtering
     risk: 'yellow',
-    place: 'others',
-    year: '2026',
-    month: '10',
-    popupType: 'Airspace incursion', // shown in popup
+  place: 'others',
+  year: ['2026'],
+  month: ['10, 11'],
+country: "Purcari, Moldova 🇲🇩",
+
+  incidents: [
+         {
+      popupType: 'Airspace incursion', // shown in popup
     date: '15 Oct 2026, 01:43 - 01:51',
     details: "A drone entered Moldovan airspace at 01:43 from Hradynivka, Odesa Oblast. At 01:51 it left the airspace again in the direction of Starokazachye, Odesa Oblast.",
     link: "https://www.army.md/en/press-releases/inform-29",
-    country: "Purcari, Moldova 🇲🇩"
-  },
+    },
+    {
+       popupType: 'Drone incursion', // shown in popup
+    date: '21 Nov 2026, 11:20 - 11:25 / 11:31 - 11:32',
+    details: "A drone entered Moldovan airspace near Purcari from Troitske in Ukraine. It left Moldovan airspace at 11:25 near Pervomaisc moving towards Troitske in Ukraine before reentering Moldova at 11:31 near Purcari, where it stayed for a minute and left once again towards Troitske.",
+    link: "https://www.army.md/index.php/en/press-releases/inform-42",
+    },
+  ]
+},
 
 
             {
@@ -2359,20 +2394,31 @@ country: "Palanca, Moldova 🇲🇩",
     country: "Ivanovca, Moldova 🇲🇩"
   },
 
-               {
+      {
     lat: 46.435,
     lng: 30.0425,
     type: 'drone',      // used for filtering
-    risk: 'yellow',
-    place: 'others',
-    year: '2026',
-    month: '10',
-    popupType: 'Airspace incursion', // shown in popup
+    risk: 'orange',
+  place: 'others',
+  year: ['2026'],
+  month: ['10, 11'],
+  country: "Tudora, Moldova 🇲🇩",
+
+  incidents: [
+         {
+       popupType: 'Airspace incursion', // shown in popup
     date: '16 Oct 2026, 03:37 - 03:38',
     details: "A drone entered Moldovan airspace around Tudora from Starokazachye, Odesa Oblast and left Moldova a minute later on the same trajectory., ",
     link: "https://www.army.md/en/press-releases/inform-30",
-    country: "Tudora, Moldova 🇲🇩"
-  },
+         },
+    {
+       popupType: 'Rocket incursion', // shown in popup
+    date: '11 Nov 2026, 06:04 - 06:09',
+    details: "Two Russian Banderol missiles entered Moldovan airspace. The first missile crossed into Moldovan airspace near Tudora from Yaski at 06:04. At 06:09 the missile left again in the direction of Starokazachye",
+    link: "https://www.army.md/index.php/en/press-releases/inform-37",
+    },
+  ]
+},
 
                   {
     lat: 48.433333,
@@ -2434,21 +2480,6 @@ country: "Palanca, Moldova 🇲🇩",
     country: "Chiștelnița, Moldova 🇲🇩"
   },
 
-         {
-    lat: 47.570278,
-    lng: 28.663333,
-    type: 'drone',      // used for filtering
-    risk: 'yellow',
-    place: 'others',
-    year: '2026',
-    month: '10',
-    popupType: 'Crash site', // shown in popup
-    date: '23 Oct 2026, 13:59 - 14:12 ',
-    details: "A Geran-4 type drone entered Moldovan airspace at 13:50 around Frunzeuca, Transnistria and disappeared from the radars at 14:10 around Pepeni, Sîngerei District. It reappeared at 14:12 near Meșeni, Rezina District. It later crashed in Chiștelnița, Telenești District near a house.",
-    link: "https://www.army.md/en/press-releases/inform-32",
-    country: "Chiștelnița, Moldova 🇲🇩"
-  },
-
             {
     lat: 47.373056,
     lng: 28.371667,
@@ -2477,6 +2508,172 @@ country: "Palanca, Moldova 🇲🇩",
     details: "A drone entered Moldovan airspace near Sobor, Soroca district and continued its way towards Viișoara, Edineț district, where it left Moldovan airspace. <br> It is possible that it is the same drone as the drones in the two incidents in Northeastern Romania later this evening.",
     link: "https://www.army.md/index.php/en/press-releases/inform-34",
     country: "Viișoara, Moldova 🇲🇩"
+  },
+
+                  {
+    lat: 46.6,
+    lng: 29.933333,
+    type: 'drone',      // used for filtering
+    risk: 'yellow',
+    place: 'others',
+    year: '2026',
+    month: '11',
+    popupType: 'Drone incursion', // shown in popup
+    date: '23 Nov 2026, 18:44 ',
+    details: "A drone entered Moldovan airspace at 18:44 near Nezavertailovka from Hradenytsi in Ukraine. It disappeared from the radars near the Cuciurgan Power Plant.",
+    link: "https://www.army.md/index.php/en/press-releases/inform-43",
+    country: "Nezavertailovka, Moldova 🇲🇩"
+  },
+
+   
+                  {
+    lat: 47.065556,
+    lng: 28.924444,
+    type: 'drone',      // used for filtering
+    risk: 'orange',
+    place: 'others',
+    year: '2026',
+    month: '11',
+    popupType: 'Crash site', // shown in popup
+    date: '17 Nov 2026, 15:45 - 18:10 ',
+    details: "Up to seven drones have been reported in Moldovan airspace on November 17th. One of these crashed in Cheltuitori. ",
+    link: "https://www.army.md/en/press-releases/inform-39",
+    country: "Cheltuitori, Moldova 🇲🇩"
+  },
+
+                     {
+    lat: 47.373611,
+    lng: 28.884444,
+    type: 'drone',      // used for filtering
+    risk: 'orange',
+    place: 'others',
+    year: '2026',
+    month: '11',
+    popupType: 'Crash site', // shown in popup
+    date: '17 Nov 2026, 15:45 - 18:10 ',
+    details: "Up to seven drones have been reported in Moldovan airspace on November 17th. One of these crashed in Pohorniceni. ",
+    link: "https://www.army.md/en/press-releases/inform-39",
+    country: "Pohorniceni, Moldova 🇲🇩"
+  },
+
+                        {
+    lat: 47.55,
+    lng: 28.916667,
+    type: 'drone',      // used for filtering
+    risk: 'orange',
+    place: 'others',
+    year: '2026',
+    month: '11',
+    popupType: 'Crash site', // shown in popup
+    date: '17 Nov 2026, 15:45 - 18:10 ',
+    details: "Up to seven drones have been reported in Moldovan airspace on November 17th. One of these crashed in Pohrebeni. ",
+    link: "https://www.army.md/en/press-releases/inform-39",
+    country: "Pohrebeni, Moldova 🇲🇩"
+  },
+
+                           {
+    lat: 47.929444,
+    lng: 28.591944,
+    type: 'drone',      // used for filtering
+    risk: 'orange',
+    place: 'others',
+    year: '2026',
+    month: '11',
+    popupType: 'Crash site', // shown in popup
+    date: '17 Nov 2026, 15:45 - 18:10 ',
+    details: "Up to seven drones have been reported in Moldovan airspace on November 17th. One of these crashed in Cuhureștii de Jos. ",
+    link: "https://www.army.md/en/press-releases/inform-39",
+    country: "Cuhureștii de Jos, Moldova 🇲🇩"
+  },
+
+                             {
+    lat: 48.116667,
+    lng: 28.1,
+    type: 'drone',      // used for filtering
+    risk: 'orange',
+    place: 'others',
+    year: '2026',
+    month: '11',
+    popupType: 'Crash site', // shown in popup
+    date: '17 Nov 2026, 15:45 - 18:10 ',
+    details: "Up to seven drones have been reported in Moldovan airspace on November 17th. One of these crashed in Băxani. ",
+    link: "https://www.army.md/en/press-releases/inform-39",
+    country: "Băxani, Moldova 🇲🇩"
+  },
+
+                                {
+    lat: 48.416667,
+    lng: 27.5,
+    type: 'drone',      // used for filtering
+    risk: 'orange',
+    place: 'others',
+    year: '2026',
+    month: '11',
+    popupType: 'Crash site', // shown in popup
+    date: '17 Nov 2026, 15:45 - 18:10 ',
+    details: "Up to seven drones have been reported in Moldovan airspace on November 17th. A possible crash has been reported in the Ocnița district. ",
+    link: "https://www.army.md/en/press-releases/inform-39",
+    country: "Ocnița, Moldova 🇲🇩"
+  },
+
+                                   {
+    lat: 46.483333,
+    lng: 28.25,
+    type: 'drone',      // used for filtering
+    risk: 'orange',
+    place: 'others',
+    year: '2026',
+    month: '11',
+    popupType: 'Crash site', // shown in popup
+    date: '17 Nov 2026, 15:45 - 18:10 ',
+    details: "Up to seven drones have been reported in Moldovan airspace on November 17th. One of the drones have been reported near the town of Leova, where it dissappeared from the radars. ",
+    link: "https://www.army.md/en/press-releases/inform-39",
+    country: "Leova, Moldova 🇲🇩"
+  },
+
+   {
+    lat: 48.323333,
+    lng: 27.689167,
+    type: 'balloon',      // used for filtering
+    risk: 'yellow',
+    place: 'others',
+    year: '2026',
+    month: '11',
+    popupType: 'Airspace incursion', // shown in popup
+    date: '07 Nov 2026, 09:15 - 09:22 ',
+    details: "An aerostat entered Moldovan airspace near Moșana at 09:15 and left again near Elizavetovca at 09:22 ",
+    link: "https://www.army.md/en/press-releases/inform-36",
+    country: "Moșana, Moldova 🇲🇩"
+  },
+
+   {
+    lat: 48.323333,
+    lng: 27.689167,
+    type: 'balloon',      // used for filtering
+    risk: 'yellow',
+    place: 'others',
+    year: '2026',
+    month: '11',
+    popupType: 'Airspace incursion', // shown in popup
+    date: '07 Nov 2026, 10:35 - 10:36 ',
+    details: "A balloon entered Moldovan airspace near Elizavetovca at 10:35 and left again near Ruslanovca at 10:36 ",
+    link: "https://www.army.md/en/press-releases/inform-36",
+    country: "Elizavetovca, Moldova 🇲🇩"
+  },
+
+      {
+    lat: 48.065278,
+    lng: 28.515000,
+    type: 'drone',      // used for filtering
+    risk: 'orange',
+    place: 'others',
+    year: '2026',
+    month: '11',
+    popupType: 'Drone incursion', // shown in popup
+    date: '04 Nov 2026, 04:23 - 04:25 ',
+    details: "A drone entered Moldovan airspace from Zahnitkiv towards Camenca in the Transnistria region. It left Moldova two minutes later in the area of Vărăncău.",
+    link: "https://www.army.md/en/press-releases/inform-35",
+    country: "Vărăncău, Moldova 🇲🇩"
   },
 
    
