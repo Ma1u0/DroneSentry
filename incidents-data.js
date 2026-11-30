@@ -1569,6 +1569,21 @@ country: "BETUL8 🇸🇴, Bulgarian EEZ, Bulgaria 🇧🇬",
     country: "Wunstorf, Germany 🇩🇪",
    note: "The Fliegerhorst Wunstorf is home to all A400M transport aircrafts of the Bundeswehr, which are used for transportation and mid-air refueling and is about one kilometer from the search area."
   },
+
+      {
+    lat: 50.865917,
+    lng: 7.142744,
+    type: 'drone',      // used for filtering
+    risk: 'yellow',
+    place: 'others',
+    year: '2026',
+     month: '11',
+    popupType: 'Drone sighting / airport closure', // shown in popup
+    date: '27 Nov 2026, 22:00 - 00:30',
+    details: "A drone has been reported over the grounds of the airport shortly before 22:00 causing all departures and arrivals to be cancelled. The airspace was opened again at 00:30",
+    link: "https://www.ksta.de/koeln/flughafen-koeln-bonn-flugbetrieb-nach-drohnensichtung-gestoppt-1427246",
+    country: "Köln-Bonn Airport, Germany 🇩🇪",
+    },
     
    /* =========================
        I R E L A N D
