@@ -2074,8 +2074,8 @@ country: "BETUL8 🇸🇴, Bulgarian EEZ, Bulgaria 🇧🇬",
   },
 
             {
-    lat: 47.883333,
-    lng: 28.35,
+    lat: 47.90917,
+    lng: 28.64444,
     type: 'drone',      // used for filtering
     risk: 'yellow',
     place: 'others',
@@ -2090,8 +2090,8 @@ country: "BETUL8 🇸🇴, Bulgarian EEZ, Bulgaria 🇧🇬",
 
    
          {
-    lat: 47.883333,
-    lng: 28.35,
+    lat: 47.890,
+    lng: 28.355,
     type: 'drone',      // used for filtering
     risk: 'yellow',
     place: 'others',
