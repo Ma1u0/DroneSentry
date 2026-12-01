@@ -4421,13 +4421,13 @@ place: 'others',
          {
     lat: 43.8172,
     lng: 29.6215,
-    type: 'vessel',      // used for filtering
+    type: 'drone',      // used for filtering
     risk: 'yellow',
     place: 'others',
     year: '2026',
     month: '11',
     popupType: 'Crash site', // shown in popup
-    date: '16 Nov 2026',
+    date: '15 Nov 2026',
     details:  "On November 15 a French aircraft reported drone debris drifting about 45 nautical miles east of Mangalia. The coast guard was supposed to asses the the debris on November 16 but had to postpone the operation due to bad weather conditions.",
     link: "https://www.digi24.ro/stiri/actualitate/misiunea-de-evaluare-a-dronelor-care-plutesc-in-deriva-in-marea-neagra-amanata-din-cauza-conditiilor-meteo-4039017",
     country: "Romanian EEZ, Romania 🇷🇴"
