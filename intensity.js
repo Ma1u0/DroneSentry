@@ -200,6 +200,27 @@ document.addEventListener('DOMContentLoaded', () => {
     adm1FeaturesByIso[iso].push(f);
   });
 
+  // Spain, Portugal and Italy include far-away islands (Canaries, Azores/Madeira,
+  // Sicily/Sardinia...), so the middle of their full outline lies out at sea.
+  // Leaflet puts a hover label at that middle, so the name would float over the
+  // ocean. For these countries we anchor the label on the mainland instead
+  // (the centre of their largest landmass).
+  const MAINLAND_LABEL_ISOS = new Set(['ESP', 'PRT', 'ITA']);
+  function mainlandCenter(geometry) {
+    if (!geometry || geometry.type !== 'MultiPolygon') return null;
+    let best = null, bestArea = -1;
+    geometry.coordinates.forEach(poly => {
+      let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
+      poly[0].forEach(([x, y]) => {
+        if (x < minX) minX = x; if (x > maxX) maxX = x;
+        if (y < minY) minY = y; if (y > maxY) maxY = y;
+      });
+      const area = (maxX - minX) * (maxY - minY);
+      if (area > bestArea) { bestArea = area; best = L.latLng((minY + maxY) / 2, (minX + maxX) / 2); }
+    });
+    return best;
+  }
+
   // Tag each incident entry with { iso3, admin1Name }
   function tagIncidents() {
     incidentsData.forEach(entry => {
@@ -346,6 +367,10 @@ document.addEventListener('DOMContentLoaded', () => {
         onEachFeature: (f, layer) => {
           const iso = f.properties.shapeGroup || f.properties.shapeISO;
           const count = countByIso[iso] || 0;
+          if (MAINLAND_LABEL_ISOS.has(iso)) {
+            const c = mainlandCenter(f.geometry);
+            if (c) layer.getCenter = () => c; // label appears on the mainland
+          }
           layer.bindTooltip(`${f.properties.shapeName}: ${count} incident${count === 1 ? '' : 's'}`);
         }
       }).addTo(map);
