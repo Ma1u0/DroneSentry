@@ -2676,6 +2676,36 @@ country: "Purcari, Moldova 🇲🇩",
     country: "Vărăncău, Moldova 🇲🇩"
   },
 
+         {
+    lat: 47.696111,
+    lng: 28.801111,
+    type: 'drone',      // used for filtering
+    risk: 'orange',
+    place: 'others',
+    year: '2026',
+    month: '12',
+    popupType: 'Drone incursion', // shown in popup
+    date: '09 Dec 2026, 06:43 - 06:50',
+    details: "A drone entered Moldovan airspace from Cremine, Ukraine and flew towards Naslavcea. The drone later disappeared from the radars near Gordinești. ",
+    link: "https://www.army.md/en/press-releases/inform-45",
+    country: "Gordinești, Moldova 🇲🇩"
+  },
+
+            {
+    lat: 48.283333,
+    lng: 26.883333,
+    type: 'drone',      // used for filtering
+    risk: 'orange',
+    place: 'others',
+    year: '2026',
+    month: '12',
+    popupType: 'Drone incursion', // shown in popup
+    date: '09 Dec 2026, Between 06:43 and 06:50 - 07:06',
+    details: "A second drone entered Moldovan airspace from Cremine, Ukraine between 06:43 and 06:50 and flew towards Naslavcea. At 07:06 the drone left Moldovan airspace and flew towards Podvirivka, Ukraine. ",
+    link: "https://www.army.md/en/press-releases/inform-45",
+    country: "Hlinaia, Moldova 🇲🇩"
+  },
+
    
      /* =========================
         N E T H E R L A N D S
