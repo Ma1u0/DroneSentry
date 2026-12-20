@@ -2700,10 +2700,25 @@ country: "Purcari, Moldova 🇲🇩",
     year: '2026',
     month: '12',
     popupType: 'Drone incursion', // shown in popup
-    date: '09 Dec 2026, Between 06:43 and 06:50 - 07:06',
+    date: '09 Dec 2026, Between 06:43 - 07:06 and 06:50 - 07:06',
     details: "A second drone entered Moldovan airspace from Cremine, Ukraine between 06:43 and 06:50 and flew towards Naslavcea. At 07:06 the drone left Moldovan airspace and flew towards Podvirivka, Ukraine. ",
     link: "https://www.army.md/en/press-releases/inform-45",
     country: "Hlinaia, Moldova 🇲🇩"
+  },
+
+               {
+    lat: 48.155833,
+    lng: 28.584167,
+    type: 'drone',      // used for filtering
+    risk: 'orange',
+    place: 'others',
+    year: '2026',
+    month: '12',
+    popupType: 'Drone incursion', // shown in popup
+    date: '15 Dec 2026, 18:16 - 18:28',
+    details: "A drone entered Moldovan airspace at 18:16 in the direction of Rîbnița before leaving near Frunzăuca at 18:28.",
+    link: "https://www.army.md/en/press-releases/unauthorized-flight-recorded-airspace-republic-moldova",
+    country: "Frunzăuca, Moldova 🇲🇩"
   },
 
    
@@ -4461,6 +4476,51 @@ place: 'others',
     details:  "On November 15 a French aircraft reported drone debris drifting about 45 nautical miles east of Mangalia. The coast guard was supposed to asses the the debris on November 16 but had to postpone the operation due to bad weather conditions.",
     link: "https://www.digi24.ro/stiri/actualitate/misiunea-de-evaluare-a-dronelor-care-plutesc-in-deriva-in-marea-neagra-amanata-din-cauza-conditiilor-meteo-4039017",
     country: "Romanian EEZ, Romania 🇷🇴"
+   },
+
+            {
+    lat: 45.050,
+    lng: 29.767,
+    type: 'drone',      // used for filtering
+    risk: 'orange',
+    place: 'others',
+    year: '2026',
+    month: '12',
+    popupType: 'Vessel attack', // shown in popup
+    date: '18 Dec 2026, around 14:00',
+    details:  "A drone hit the Panama-flagged tanker 'ORIS SOFI'. 13 crew members were rescued while the Turkish captain is still missing. <br> The Romanian SAR Apollo rescue vessel was almost hit by a second drone during rescue opearions at the ORIS SOFI. <br> According to Romanian President Dan, 'there is no doubt, this is Russian aggression on commercial ships'",
+    link: "https://www.politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania/",
+    country: "ORIS SOFI 🇵🇦, Romanian territorial waters, Romania 🇷🇴"
+   },
+
+               {
+    lat: 45.00,
+    lng: 29.58,
+    type: 'drone',      // used for filtering
+    risk: 'orange',
+    place: 'others',
+    year: '2026',
+    month: '12',
+    popupType: 'Vessel attack', // shown in popup
+    date: '18 Dec 2026, around 18:44',
+    details:  "The Cypriot vessel 'QUEEN B II' was hit by a drone approximately two minutes after the 'GMA SULTAN' was hit. The vessel did not ask for emergency assistance as the ship did not catch fire. <br> According to Romanian President Dan, 'there is no doubt, this is Russian aggression on commercial ships'",
+    link: "https://www.politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania/",
+    country: "QUEEN B II 🇨🇾, Romanian territorial waters, Romania 🇷🇴"
+   },
+
+                  {
+    lat: 45.100,
+    lng: 29.767,
+    type: 'drone',      // used for filtering
+    risk: 'orange',
+    place: 'others',
+    year: '2026',
+    month: '12',
+    popupType: 'Vessel attack', // shown in popup
+    date: '18 Dec 2026, around 18:40',
+    details:  "The Togo-flagged vessel 'GMA SULTAN' was hit by a drone. <br> According to Romanian President Dan, 'there is no doubt, this is Russian aggression on commercial ships'",
+    link: "https://www.politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania/",
+    country: "GMA SULTAN 🇹🇬, Romanian territorial waters, Romania 🇷🇴"
    },
    
  /* =========================
