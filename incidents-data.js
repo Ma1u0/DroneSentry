@@ -4494,8 +4494,8 @@ place: 'others',
    },
 
                {
-    lat: 45.00,
-    lng: 29.58,
+    lat: 45.0776,
+    lng: 29.7032,
     type: 'drone',      // used for filtering
     risk: 'orange',
     place: 'others',
