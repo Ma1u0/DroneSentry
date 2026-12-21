@@ -4481,7 +4481,7 @@ place: 'others',
             {
     lat: 45.050,
     lng: 29.767,
-    type: 'drone',      // used for filtering
+    type: 'vessel',      // used for filtering
     risk: 'orange',
     place: 'others',
     year: '2026',
@@ -4496,7 +4496,7 @@ place: 'others',
                {
     lat: 45.0776,
     lng: 29.7032,
-    type: 'drone',      // used for filtering
+    type: 'vessel',      // used for filtering
     risk: 'orange',
     place: 'others',
     year: '2026',
@@ -4511,7 +4511,7 @@ place: 'others',
                   {
     lat: 45.100,
     lng: 29.767,
-    type: 'drone',      // used for filtering
+    type: 'vessel',      // used for filtering
     risk: 'orange',
     place: 'others',
     year: '2026',
