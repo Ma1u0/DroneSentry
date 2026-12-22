@@ -4522,6 +4522,25 @@ place: 'others',
     link: "https://www.politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania/",
     country: "GMA SULTAN 🇹🇬, Romanian territorial waters, Romania 🇷🇴"
    },
+
+    /* =========================
+       S E R B I A
+    ========================= */
+
+    {
+    lat: 44.655556,
+    lng: 20.259167,
+    type: 'drone',      // used for filtering
+    risk: 'orange',
+    place: 'infrastructure',
+    year: '2026',
+     month: '12',
+    popupType: 'Crash site', // shown in popup
+    date: '12 Dec 2026, 03:14 - 03:55',
+    details: "A fire was spotted at 03:14 which was followed by multiple explosions at 03:38 at the Prva Iskra explosives manufacturing plant in Barič. The explosion killed 20 and injured 1772 people. <br> According to 'The Times', the plant stored 16 tonnes of pentolite, which was supposed to be delivered to the Czech STV Group, which regularly supplies ammunition to Ukraine. <br><br> According to Western intelligence officials, armed drones attacked the Prva Iskra explosives manufacturing plant in Barič on behalf of Russia's military intelligence service GRU. <br> If confirmed, this would mark the first deadly attack in Russia’s “hybrid” war since the beginning of the full scale invasion of Ukraine  ",
+    link: "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
+    country: "Prva Iskra, Barič, Serbia 🇷🇸 "
+  },
    
  /* =========================
        S P A I N
