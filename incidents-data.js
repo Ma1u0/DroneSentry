@@ -1002,6 +1002,21 @@ country: "BETUL8 🇸🇴, Bulgarian EEZ, Bulgaria 🇧🇬",
     link: "https://www.dw.com/en/russian-helicopter-suspected-of-violating-finnish-airspace/a-80010133",
     country: "Loviisa, Finland 🇫🇮"
   },
+
+        {
+    lat: 63.4856,
+    lng: 25.9520,
+    type: 'drone',      // used for filtering
+    risk: 'orange',
+    place: 'others',
+    year: '2026',
+     month: '12',
+    popupType: 'Airspace incursion / crash site', // shown in popup
+    date: '23 Dec 2026, 11:18 - 11:55',
+    details: "A drone entered Finnish airspace from Finland`s eastern border at 11:18. At 11:43 the order to shoot the object down was given and at 11:55 F/A-18 hornet jets finally downed the drone around 20 kilometers northeast from Pihtipudas. The flightpath of the drone did not pass populated territories. <br> It is unknown wether the drone was armed or not. ",
+    link: "https://yle.fi/a/74-20263893",
+    country: "Pihtipudas, Finland 🇫🇮"
+  },
      /* =========================
        F R A N C E
     ========================= */
