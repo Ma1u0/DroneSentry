@@ -2737,6 +2737,22 @@ country: "Purcari, Moldova 🇲🇩",
   },
 
    
+               {
+    lat: 48.125278,
+    lng: 28.232778,
+    type: 'drone',      // used for filtering
+    risk: 'orange',
+    place: 'others',
+    year: '2026',
+    month: '12',
+    popupType: 'Crash site', // shown in popup
+    date: '23 Dec 2026',
+    details: "A drone was found near the village of Țepilova in the Soroca district. Around 200 meters from the drone, investigators found a 90 kilogram heavy thermobaric warhead.",
+    link: "https://newsmaker.md/ru/dron-v-sorokskom-raione-pravoohraniteli-obnarujili-boevuyu-chast-massoi-okolo-90-kg-gotovitsya-kontroliruemyi-vzryv",
+    country: "Țepilova, Moldova 🇲🇩"
+  },
+
+   
      /* =========================
         N E T H E R L A N D S
     ========================= */
