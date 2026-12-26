@@ -1007,15 +1007,30 @@ country: "BETUL8 🇸🇴, Bulgarian EEZ, Bulgaria 🇧🇬",
     lat: 63.4856,
     lng: 25.9520,
     type: 'drone',      // used for filtering
-    risk: 'orange',
+    risk: 'red',
     place: 'others',
     year: '2026',
      month: '12',
     popupType: 'Airspace incursion / crash site', // shown in popup
     date: '23 Dec 2026, 11:18 - 11:55',
-    details: "A drone entered Finnish airspace from Finland`s eastern border at 11:18. At 11:43 the order to shoot the object down was given and at 11:55 F/A-18 hornet jets finally downed the drone around 20 kilometers northeast from Pihtipudas. The flightpath of the drone did not pass populated territories. <br> It is unknown wether the drone was armed or not. ",
+    details: "A Russian Kh-101 entered Finnish airspace from Finland`s eastern border at 11:18. At 11:43 the order to shoot the object down was given and at 11:55 F/A-18 hornet jets finally downed the missile around 20 kilometers northeast from Pihtipudas. The flightpath of the drone did not pass populated territories. <br> The missile was downed about 30 kilometers from Finland`s largest ammunition depot Haapajärvi. <br><br> According to President Stubb, the incident was an accident and Finnish border guards were informed by Russian border guards. ",
     link: "https://yle.fi/a/74-20263893",
     country: "Pihtipudas, Finland 🇫🇮"
+  },
+
+           {
+    lat: 60.15,
+    lng: 25.70,
+    type: 'jet',      // used for filtering
+    risk: 'red',
+    place: 'others',
+    year: '2026',
+     month: '12',
+    popupType: 'Airspace incursion', // shown in popup
+    date: '25 Dec 2026, around 21:00',
+    details: "A Russian AN 124 transport airplane, which was en route to Kaliningrad, violated Finnish airspace for about two minutes around 21:00.",
+    link: "https://yle.fi/a/74-20263911/64-3-316576",
+    country: "Gulf of Finland, Finland 🇫🇮"
   },
      /* =========================
        F R A N C E
@@ -3666,6 +3681,22 @@ lng: 3.8275,
     details: "At 23:50 a Russian drone flew up to 25 kilometers deep into Polish airspace, coming close to the city of Chełm. The drone flew into Ukrainian airspace after eight minutes. <br> The Polish army was allowed to shoot the drone down but decided against to avoid collateral damage.",
     link: "https://wiadomosci.wp.pl/mial-dotrzec-az-w-okolice-chelma-nowe-informacje-o-rosyjskim-dronie-7354384486713344a",
     country: "Ludwinów, Poland 🇵🇱",
+  },
+
+   
+            {
+    lat: 50.659722,
+    lng: 23.816944,
+    type: 'drone',      // used for filtering
+    risk: 'red',
+    place: 'others',
+    year: '2026',
+    month: '12',
+    popupType: 'Drone incursion / crash site', // shown in popup
+    date: '26 Dec 2026, 19:24 - 19:26 ',
+    details: "A Russian drone entered Polish airspace from Ukraine and flew for two and a half minutes before crashing in Miętkie-Kolonia, around 13 kilometers from Hrubieszów. According to the Polish army, the drone might have crossed into Poland due to Ukrainian electronic warfare measures. ",
+    link: "https://wiadomosci.onet.pl/kraj/rosyjski-dron-naruszyl-polska-przestrzen-powietrzna-trwa-akcja-poszukiwawcza/2v64kpk",
+    country: "Miętkie-Kolonia, Poland 🇵🇱",
   },
    
      /* =========================
