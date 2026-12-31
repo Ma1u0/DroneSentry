@@ -2767,6 +2767,21 @@ country: "Purcari, Moldova 🇲🇩",
     country: "Țepilova, Moldova 🇲🇩"
   },
 
+                  {
+    lat: 45.539167,
+    lng: 28.442778,
+    type: 'drone',      // used for filtering
+    risk: 'orange',
+    place: 'others',
+    year: '2026',
+    month: '12',
+    popupType: 'Drone incursion', // shown in popup
+    date: '30 Dec 2026, 12:11 - 12:12',
+    details: "A jet-powered drone entered Moldovan airspace moving towards Etulia before leaving a minute later towards Reni, in the Odesa region.",
+    link: "https://www.army.md/index.php/en/press-releases/aerial-object-crossed-airspace-republic-moldova-without-authorization-southern-part",
+    country: "Etulia, Moldova 🇲🇩"
+  },
+
    
      /* =========================
         N E T H E R L A N D S
