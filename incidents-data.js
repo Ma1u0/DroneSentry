@@ -2783,6 +2783,65 @@ country: "Purcari, Moldova 🇲🇩",
   },
 
    
+                  {
+    lat: 47.33041,
+    lng: 29.567113,
+    type: 'drone',      // used for filtering
+    risk: 'orange',
+    place: 'others',
+    year: '2026',
+    month: '12',
+    popupType: 'Drone incursion', // shown in popup
+    date: '27 Dec 2026, 19:28 - 19:29',
+    details: "A jet-proppeller drone entered Moldovan airspace towards Carmanova, Transnistria before leaving leaving the airspace a minute later near Colosova and flying towards Vasylivka, Ukraine.",
+    link: "https://www.army.md/index.php/en/press-releases/inform-49",
+    country: "Colosova, Moldova 🇲🇩"
+  },
+
+                     {
+    lat: 48.433333,
+    lng: 27.333333,
+    type: 'drone',      // used for filtering
+    risk: 'orange',
+    place: 'others',
+    year: '2026',
+    month: '12',
+    popupType: 'Drone incursion', // shown in popup
+    date: '27 Dec 2026, 08:51 - 09:02',
+    details: "A drone entered Moldovan airspace near Rudi, Soroca district from Mironovka, Vinnytsia in Ukraine. The drone then flew towards Naslavcea and Clocușna before leaving near Grimăncăuți, Briceni flying towards Kelmentsi, Chernivtsi in Ukraine.",
+    link: "https://www.army.md/index.php/en/press-releases/inform-48",
+    country: "Clocușna, Moldova 🇲🇩"
+  },
+
+{
+    lat: 48.069722,
+    lng: 27.901667,
+    type: 'drone',      // used for filtering
+    risk: 'orange',
+    place: 'others',
+    year: '2026',
+    month: '12',
+    popupType: 'Drone incursion', // shown in popup
+    date: '27 Dec 2026, 07:28 - 07:54',
+    details: "A drone entered Moldovan airspace from Domnytsia in the Odesa region of Ukraine towards Colbasna, continuing over Plopi and Zaluceni in Transnistria. It then passed Chetrosu (Drochia district) and Rujnița (Ocnița district) towards Colicăuți and Cotiujeni, before leaving near Larga, Briceni flying towards Kelmentsi, Chernivtsi in Ukraine.",
+    link: "https://www.army.md/index.php/en/press-releases/inform-47",
+    country: "Chetrosu, Moldova 🇲🇩"
+  },
+
+     {
+    lat: 48.313333,
+    lng: 27.554444,
+    type: 'drone',      // used for filtering
+    risk: 'orange',
+    place: 'others',
+    year: '2026',
+    month: '12',
+    popupType: 'Drone incursion', // shown in popup
+    date: '27 Dec 2026, 02:02 - 02:13',
+    details: "A jet-powered drone entered Moldovan airspace from Mohyliv-Podilskyi in the Vinnytsia region of Ukraine towards Otaci. It headed towards Edineț, then changed direction back to its original route before disappearing from radar near Cernoleuca, Dondușeni district.",
+    link: "https://www.army.md/index.php/en/press-releases/inform-46",
+    country: "Cernoleuca, Moldova 🇲🇩"
+  },
      /* =========================
         N E T H E R L A N D S
     ========================= */
