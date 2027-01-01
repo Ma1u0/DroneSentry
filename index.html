@@ -453,7 +453,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const weekKeys = Object.keys(weekCounts).map(Number).sort((a, b) => a - b);
   const chartWeekLabels = weekKeys.map(ms => {
     const d = new Date(ms);
-    return `${MONTH_SHORT[d.getUTCMonth()]} ${d.getUTCDate()}`;
+    return `${MONTH_SHORT[d.getUTCMonth()]} ${d.getUTCDate()} ’${String(d.getUTCFullYear()).slice(2)}`;
   });
   const chartWeekData = weekKeys.map(k => weekCounts[k]);
 
